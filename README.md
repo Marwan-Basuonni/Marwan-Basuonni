@@ -1,113 +1,65 @@
-<h1 align="center">Hi 👋, I'm Marwan Alaa</h1>
-
-<h3 align="center">
-AI Automation Enthusiast | n8n Workflow Builder | Aspiring AI Agent Engineer
-</h3>
-
-<p align="center">
-Passionate about building real-world automation systems using AI and workflow tools.
-</p>
-
-<hr>
-
-<h2>🧠 About Me</h2>
-
-<ul>
-<li>🇪🇬 Based in Egypt</li>
-<li>🎓 18 years old</li>
-<li>🤖 Learning AI Automation & Agent Systems</li>
-<li>⚙️ Building workflows with n8n</li>
-<li>💬 Creating Telegram automation bots</li>
-<li>🎯 Interested in building systems that save time and automate business tasks</li>
-</ul>
-
-<hr>
-
-<h2>🛠️ Tools & Technologies</h2>
-
-<ul>
-<li>n8n – Workflow automation</li>
-<li>Python (basic) – Automation & AI experimentation</li>
-<li>OpenAI / Gemini APIs</li>
-<li>REST APIs</li>
-<li>Telegram Bot API</li>
-<li>Git & GitHub</li>
-<li>Tavily API</li>
-</ul>
-
-<hr>
-
-<h2>📂 Current Focus</h2>
-
-<ul>
-<li>🤖 AI Telegram Agents</li>
-<li>🔎 Automated Research Bots</li>
-<li>📊 Business Automation Workflows</li>
-<li>🧠 AI Decision-making Agents</li>
-</ul>
+<h2>Hey 👋, I'm <a href="#">Marwan Basuonni</a></h2>
 
 <p>
-My goal is to become a professional AI Automation Engineer building scalable systems for businesses.
+I'm an <strong>AI Automation enthusiast</strong> from 🇪🇬 Egypt.  
+Currently focused on building automation systems using <strong>AI agents</strong> and workflow tools like <strong>n8n</strong>.  
+I enjoy creating intelligent systems that connect APIs, automate tasks, and help businesses save time.
 </p>
-
-<hr>
-
-<h2>💼 Freelance Skills</h2>
-
-<ul>
-<li>🎨 Logo Design</li>
-<li>⌨️ Data Entry</li>
-<li>⚙️ Automation Workflow Design</li>
-</ul>
-
-<hr>
-
-<h2>📈 Learning Journey</h2>
 
 <p>
-Currently improving my skills in:
+<a href="https://github.com/"><img src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github" alt="GitHub Badge"></a>
+<a href="#"><img src="https://img.shields.io/badge/-Automation%20Engineer-0A66C2?style=flat-square" alt="Automation Badge"></a>
+<a href="#"><img src="https://img.shields.io/badge/-AI%20Agents-14c767?style=flat-square" alt="AI Badge"></a>
 </p>
 
-<ul>
-<li>AI Agents</li>
-<li>Automation Systems</li>
-<li>APIs & Integrations</li>
-<li>Workflow Engineering</li>
-</ul>
+<img align="right" src="https://media1.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" />
 
-<hr>
-
-<h2>🌐 Future Goals</h2>
+<h2>⚡️ A Few Quick Facts</h2>
 
 <ul>
-<li>Build advanced AI automation solutions</li>
-<li>Work on real-world automation systems for businesses</li>
-<li>Launch automation products and tools</li>
+
+<li>🔭 I’m currently working on <strong>AI Automation Projects</strong> using n8n.</li>
+
+<li>🧐 Learning about <strong>AI Agents</strong>, <strong>Automation Systems</strong>, and <strong>APIs Integration</strong>.</li>
+
+<li>👨‍💻 Most of my projects are available on <a href="https://github.com/">GitHub</a>.</li>
+
+<li>🤖 Building <strong>Telegram AI Bots</strong> and automation workflows.</li>
+
+<li>💬 Ask me about <strong>n8n, automation, AI tools, and Telegram bots</strong>.</li>
+
+<li>🎯 My goal is to become a <strong>Professional AI Automation Engineer</strong>.</li>
+
+<li>🎉 Fun Fact: I love building systems that automate boring tasks.</li>
+
 </ul>
 
-<hr>
+<h2>🚀 Some Tools I Use</h2>
 
-<h2>📫 Connect With Me</h2>
+<p align="left">
 
+<!-- n8n -->
+<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/n8n.svg" alt="n8n" width="25" height="25"/>
+
+<!-- Python -->
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original-wordmark.svg" alt="python" width="25" height="25"/>
+
+<!-- GitHub -->
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="github" width="25" height="25"/>
+
+<!-- Docker -->
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="25" height="25"/>
+
+<!-- Google Sheets -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" alt="google sheets" width="25" height="25"/>
+
+<!-- Gmail -->
+<img src="https://www.vectorlogo.zone/logos/gmail/gmail-icon.svg" alt="gmail" width="25" height="25"/>
+
+<!-- Google Drive -->
+<img src="https://www.vectorlogo.zone/logos/google_drive/google_drive-icon.svg" alt="google drive" width="25" height="25"/>
+
+</p>
 <p>
-Feel free to explore my repositories and see the automation systems I'm building.
-</p>
-
-<p align="center">
 ⭐ Always learning. Always building.
 </p>
-
-<!--
-**Marwan-Basuonni/Marwan-Basuonni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
