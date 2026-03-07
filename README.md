@@ -55,6 +55,11 @@ I enjoy creating intelligent systems that connect APIs, automate tasks, and help
 
 <!-- Gmail -->
 <img src="https://www.vectorlogo.zone/logos/gmail/gmail-icon.svg" alt="gmail" width="25" height="25"/>
+<!-- LinkedIn -->
+<a href="https://www.linkedin.com/in/marwan-basuonni-a67b56357">
+  <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn Badge">
+</a>
+
 
 <!-- Google Drive -->
 <img src="https://www.vectorlogo.zone/logos/google_drive/google_drive-icon.svg" alt="google drive" width="25" height="25"/>
